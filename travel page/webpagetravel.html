@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Himachal Pradesh - The Land of Gods</title>
+    <style>
+        /* --- Internal CSS Starts Here --- */
+
+        /* Basic Body & Font Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Main Container for Centering Content */
+        .container {
+            width: 85%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        /* Header Styling with Background Image */
+        header {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/pexels-baskincreativeco-1766838.jpg");
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: #0056b3 3px solid;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: bold;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #0056b3;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 20px;
+            margin-bottom: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #f4f4f4;
+            padding-bottom: 10px;
+        }
+
+        /* Image Gallery Styling */
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap; /* Allows images to wrap on smaller screens */
+        }
+
+        .gallery img {
+            width: 26%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.5s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Travel Packages Table Styling */
+        .packages-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        /* Gareeb */
+
+        .packages-table th, .packages-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .packages-table th {
+            background-color: #0056b3;
+            color: white;
+        }
+
+        .packages-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .packages-table tr:hover {
+            background-color: #ddd;
+        }
+
+        /* Contact & Booking Section */
+        .booking-info {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .booking-info span {
+            font-weight: bold;
+            color: #0056b3;
+        }
+
+        /* Footer Styling */
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Incredible Himachal</h1>
+            <p>Your Gateway to the Himalayas</p>
+        </div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#packages">Packages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <div id="about" class="section">
+            <h2>Discover Himachal Pradesh 🏔️</h2>
+            <p>
+                Welcome to Himachal Pradesh, often referred to as "Devbhoomi" or the Land of the Gods. Nestled in the heart of the Western Himalayas, this state is a paradise for nature lovers, adventure seekers, and spiritual wanderers alike. From the snow-capped peaks of the Dhauladhar range to the lush green valleys of Kullu and Kangra, Himachal offers breathtaking landscapes, serene monasteries, and thrilling activities. Explore its charming hill stations, ancient temples, and vibrant culture.
+            </p>
+        </div>
+
+        <div id="gallery" class="section">
+            <h2>Image Gallery</h2>
+            <div class="gallery">
+                
+                <img src="assets/kanishka-jeewantha-d8s61vqhvuk-unsplash.jpg"alt="A beautiful snowy landscape of Shimla, a popular hill station in Himachal.">
+                
+                <img src="assets/meric-dagli-k-ejtalL1Ik-unsplash.jpg" alt="Lush green Parvati Valley with the river flowing through it.">
+                
+                <img src="assets/premium_photo-1661962740957-ccd5130e194e.avif" alt="The barren, majestic mountains of Spiti Valley.">
+            </div>
+        </div>
+
+        <div id="packages" class="section">
+            <h2>Travel Packages</h2>
+            <table class="packages-table">
+                <thead>
+                    <tr>
+                        <th>Package Name</th>
+                        <th>Duration</th>
+                        <th>Highlights</th>
+                        <th>Price (per person)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Shimla-Manali Magic</td>
+                        <td>5 Nights / 6 Days</td>
+                        <td>Shimla, Kufri, Manali, Solang Valley</td>
+                        <td>₹ 15,500</td>
+                    </tr>
+                    <tr>
+                        <td>Spiti Valley Adventure</td>
+                        <td>8 Nights / 9 Days</td>
+                        <td>Kaza, Tabo, Key Monastery, Chandratal Lake</td>
+                        <td>₹ 24,000</td>
+                    </tr>
+                    <tr>
+                        <td>Dharamshala & Dalhousie Bliss</td>
+                        <td>6 Nights / 7 Days</td>
+                        <td>McLeod Ganj, Khajjiar, Dalai Lama Temple</td>
+                        <td>₹ 18,999</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div id="contact" class="section booking-info">
+            <h2>Ready to Book Your Trip?</h2>
+            <p>
+                Contact us today to customize your package or to get more details.
+                <br>
+                Call us at: <span>+91-9876543210</span> or email us.
+            </p>
+            <a href="mailto:bookings@incrediblehimachal.com" style="display:inline-block; background-color:#0056b3; color:white; padding:10px 20px; text-decoration:none; border-radius:5px;">Book Now</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2025 Incredible Himachal Tours. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
